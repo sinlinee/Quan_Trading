@@ -1,0 +1,7 @@
+_pycache_
+
+node_modules/
+
+.vscode
+
+.pyc
